@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_NAME = 'fantasy-realm-offline-v28-level-dmg';
+const CACHE_NAME = 'fantasy-realm-offline-v29-base-atk';
 const APP_SHELL = [
   './', './index.html', './style.css', './game.js',
   './manifest.webmanifest', './icon.svg', './icon192.png', './icon512.png'
