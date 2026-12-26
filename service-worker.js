@@ -1,11 +1,11 @@
 'use strict';
-const CACHE_NAME = 'fantasy-realm-offline-v29-base-atk';
+const CACHE_NAME = 'fantasy-realm-offline-v30-fresh-cache';
 const APP_SHELL = [
   './', './index.html', './style.css', './game.js',
   './manifest.webmanifest', './icon.svg', './icon192.png', './icon512.png'
 ];
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
   event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE_NAME).map(key => caches.delete(key)))).then(() => self.clients.claim()));
@@ -15,21 +15,13 @@ self.addEventListener('fetch', event => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
-  if (req.mode === 'navigate') {
-    event.respondWith(fetch(req).then(response => {
-      if (response && response.ok) {
-        const copy = response.clone();
-        caches.open(CACHE_NAME).then(cache => cache.put('./index.html', copy));
-      }
-      return response;
-    }).catch(() => caches.match('./index.html')));
-    return;
-  }
-  event.respondWith(caches.match(req).then(cached => cached || fetch(req).then(response => {
+  // có mạng thì luôn lấy bản mới (hỏi lại server), mất mạng mới xài bản đã lưu
+  const key = req.mode === 'navigate' ? './index.html' : req;
+  event.respondWith(fetch(req.url, { cache: 'no-cache' }).then(response => {
     if (response && response.ok) {
       const copy = response.clone();
-      caches.open(CACHE_NAME).then(cache => cache.put(req, copy));
+      event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.put(key, copy)));
     }
     return response;
-  })));
+  }).catch(() => caches.match(key)));
 });
