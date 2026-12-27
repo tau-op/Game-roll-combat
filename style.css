@@ -70,3 +70,56 @@ nav{position:sticky;top:0;z-index:8;}
 .buffs .b0{color:#c5ccd8}.buffs .b1{color:#9fd0ff}.buffs .b2{color:#d9b3ff}.buffs .b3{color:#ffd58a}.buffs .b4{color:#ff9d7a}.buffs .b5{color:#ff86a8}.buffs .b6{color:#7dffe0;font-weight:700}
 
 .star-tag{font-size:11px;line-height:1.5;margin:4px 0;color:#ffd58a}
+
+.hud-pause{position:absolute;left:5px;bottom:8px;z-index:8;font-size:11px;padding:5px 8px;opacity:.95}
+.pause-veil{position:absolute;inset:0;z-index:5;background:#0009;align-items:center;justify-content:center;font-weight:800;color:#fff;touch-action:none}
+.quit-ask{position:fixed;inset:0;z-index:999;background:#000b;display:flex;align-items:center;justify-content:center;padding:16px}
+
+.bag-search{width:100%;box-sizing:border-box;margin:10px 0;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:#0e1527;color:inherit;font-size:16px}
+.bag{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:0;padding:4px 3px 6px;border-radius:10px;border:1.5px solid var(--rc,#56657e);background:#111a2c;color:inherit;text-align:center}
+.tile.on{box-shadow:0 0 0 2px var(--cyan) inset}
+.t-top{display:flex;justify-content:space-between;width:100%;height:14px;font-size:11px;font-style:normal;color:var(--cyan)}
+.t-top i{font-style:normal}
+.t-emoji{font-size:26px;line-height:1.1}
+.t-name{font-size:10.5px;line-height:1.2;height:2.4em;overflow:hidden;width:100%;overflow-wrap:anywhere}
+.t-sub{font-size:9px;color:var(--rc,#9fb0c8)}
+.r-rare{--rc:#4ea1ff}.r-epic{--rc:#b477ff}.r-legendary{--rc:#ffc13b}.r-mythic{--rc:#ff5f7a}.r-divine{--rc:#3fe0a5}.r-secret{--rc:#f06bff}
+.sheet{position:fixed;inset:0;z-index:9;background:#000b;display:flex;align-items:flex-end;justify-content:center}
+.sheet-card{width:100%;max-width:560px;max-height:85vh;overflow:auto;box-sizing:border-box;background:#0b1020;border-radius:16px 16px 0 0;padding:12px 12px 20px;border-top:1px solid var(--cyan)}
+.sheet-x{float:right;margin-bottom:8px}
+#sheetbody{clear:both}
+.sheet .item:hover{transform:none}
+.sheet-trait{width:100%;margin-top:8px}
+
+.wline{display:flex;justify-content:space-between;align-items:center;gap:8px;border-left:4px solid var(--wc,#8d9bb3);background:#0e1527;border-radius:8px;padding:8px 10px;margin:6px 0}
+.wline b,.wline small{color:var(--wc,#b9c4d8)}
+.wline .small{color:#dbe6f5}
+.wline button{flex:none;font-size:11px}
+.w-common{--wc:#9fb0c8}.w-rare{--wc:#4ea1ff}.w-epic{--wc:#b477ff}.w-legendary{--wc:#ffc13b}.w-divine{--wc:#3fe0a5}.w-special,.w-unique{--wc:#ff6bc1}
+.rt{color:var(--wc)}
+.pick3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+.pick3 button{display:flex;flex-direction:column;align-items:center;font-size:12px;padding:8px 2px}
+.pick3 button.sel{border-color:#ffc13b;box-shadow:0 0 0 1px #ffc13b}
+.pick3 small{font-size:10px;opacity:.75}
+.wide{width:100%;margin-top:8px}
+.keeprow{gap:8px;margin-top:8px}.keeprow button{flex:1;font-weight:700}
+.keeprow .keep{background:#12a672;color:#fff}.keeprow .skip{background:#d63c3c;color:#fff}
+.newh{color:#ffc13b;text-align:center;margin:10px 0 4px}
+.evo{margin:6px 0 10px}
+#traitinfo select{width:100%}
+.tile,.tile span{white-space:normal}
+
+.chestbox{text-align:center;border-color:var(--cc)}
+.chest-art{font-size:76px;line-height:1.15;filter:drop-shadow(0 0 18px var(--cc))}
+.chestbox h3{color:var(--cc);margin:4px 0}
+.chestbox .wline{text-align:left}
+.shop3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tile.big{padding:14px 4px}.tile.big .t-emoji{font-size:40px}.tile.big .t-name{font-size:12px}
+.tile.sold{opacity:.4}
+.t-price{font-size:10px;font-weight:700}
+.grid.compact{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.grid.compact .item{padding:6px 3px;min-height:0;text-align:center;overflow:hidden}
+.grid.compact .item h3{font-size:10px;margin:2px 0;overflow-wrap:anywhere}
+.grid.compact .item small,.grid.compact .item .trait-tag,.grid.compact .item div:not(.emoji):not(.rarity):not(.star-tag){display:none}
+.grid.compact .rarity,.grid.compact .star-tag{font-size:9px}
