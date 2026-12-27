@@ -65,3 +65,8 @@ nav{position:sticky;top:0;z-index:8;}
 .trait-tag{font-size:11px;line-height:1.35;margin:4px 0 6px;padding:4px 6px;border-radius:7px;border:1px solid var(--line);color:#cfd8ea;overflow-wrap:anywhere}
 .trait-tag.g-rare{border-color:#4aa8ff;color:#9fd0ff}.trait-tag.g-epic{border-color:#b96bff;color:#d9b3ff}.trait-tag.g-legendary{border-color:#ffb52e;color:#ffd58a}.trait-tag.g-unique{border-color:#ff5c7a;color:#ffabba}
 .row.wrap{flex-wrap:wrap;gap:6px}
+
+.buffs{font-size:11px;line-height:1.5;margin:4px 0 6px;text-align:left}.buffs small{opacity:.7}
+.buffs .b0{color:#c5ccd8}.buffs .b1{color:#9fd0ff}.buffs .b2{color:#d9b3ff}.buffs .b3{color:#ffd58a}.buffs .b4{color:#ff9d7a}.buffs .b5{color:#ff86a8}.buffs .b6{color:#7dffe0;font-weight:700}
+
+.star-tag{font-size:11px;line-height:1.5;margin:4px 0;color:#ffd58a}
