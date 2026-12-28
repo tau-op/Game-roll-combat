@@ -123,3 +123,8 @@ nav{position:sticky;top:0;z-index:8;}
 .grid.compact .item h3{font-size:10px;margin:2px 0;overflow-wrap:anywhere}
 .grid.compact .item small,.grid.compact .item .trait-tag,.grid.compact .item div:not(.emoji):not(.rarity):not(.star-tag){display:none}
 .grid.compact .rarity,.grid.compact .star-tag{font-size:9px}
+
+#gearhud{position:absolute;left:50%;transform:translateX(-50%);bottom:5px;z-index:5;display:flex;gap:3px;pointer-events:none}
+#gearhud span{display:flex;flex-direction:column;align-items:center;width:27px;padding:2px 0;border-radius:6px;background:rgba(5,12,24,.62);border:1px solid rgba(117,198,255,.3);line-height:1.15}
+#gearhud i{font-style:normal;font-size:13px}#gearhud b{font-size:9px;color:#8dffc6}
+#gearhud .cd i{opacity:.4}#gearhud .cd b{color:#fff}#gearhud .buff b{color:#ffd36a}#gearhud .empty{opacity:.35}
