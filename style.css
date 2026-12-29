@@ -128,3 +128,14 @@ nav{position:sticky;top:0;z-index:8;}
 #gearhud span{display:flex;flex-direction:column;align-items:center;width:27px;padding:2px 0;border-radius:6px;background:rgba(5,12,24,.62);border:1px solid rgba(117,198,255,.3);line-height:1.15}
 #gearhud i{font-style:normal;font-size:13px}#gearhud b{font-size:9px;color:#8dffc6}
 #gearhud .cd i{opacity:.4}#gearhud .cd b{color:#fff}#gearhud .buff b{color:#ffd36a}#gearhud .empty{opacity:.35}
+
+#autoroll{position:fixed;inset:0;z-index:60;background:rgba(3,8,16,.75);display:flex;align-items:center;justify-content:center;padding:16px}
+.autobox{width:100%;max-width:360px;max-height:85vh;overflow:auto;background:#111c30;border:1px solid #2e4a6e;border-radius:16px;padding:16px}
+.autogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}.autogrid button:disabled{opacity:.4}
+.delchip{display:flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid #2e4a6e;border-radius:10px}
+
+/* Tết */
+.tet-banner{background:linear-gradient(160deg,#5c1111,#2a0b14 60%,#3b2406);border:1px solid #d9a441}
+.tet-art{display:flex;justify-content:center;align-items:center;gap:18px;font-size:56px}.tet-art img{width:96px;height:96px;filter:drop-shadow(0 0 12px #ffae2b)}
+#tetswap{position:fixed;inset:0;z-index:60;background:rgba(3,8,16,.75);display:flex;align-items:center;justify-content:center;padding:16px}
+#tetswap input[type=range]{width:100%}
